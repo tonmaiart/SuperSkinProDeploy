@@ -1,0 +1,3 @@
+#!/bin/sh
+# Checks the commit form; see docs/commit-form.md.
+exec python "$(git rev-parse --show-toplevel)/tests/commit_form.py" commit-msg "$1"

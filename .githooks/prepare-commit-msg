@@ -1,0 +1,3 @@
+#!/bin/sh
+# Offers the commit form to an editor commit and remembers an amend; see docs/commit-form.md.
+exec python "$(git rev-parse --show-toplevel)/tests/commit_form.py" prepare-msg "$1" "$2" "$3"
