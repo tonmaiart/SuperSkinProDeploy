@@ -1,0 +1,2 @@
+# Git runs these with sh, which rejects a carriage return after the shebang.
+.githooks/* text eol=lf
